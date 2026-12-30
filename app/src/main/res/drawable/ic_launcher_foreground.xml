@@ -1,0 +1,11 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Shield with phone handset, fleet green on navy. -->
+    <path android:fillColor="#7fd069"
+        android:pathData="M54,14 L84,24 L84,52 Q84,78 54,94 Q24,78 24,52 L24,24 Z" />
+    <path android:fillColor="#16222f"
+        android:pathData="M54,22 L77,30 L77,52 Q77,72 54,85 Q31,72 31,52 L31,30 Z" />
+    <path android:fillColor="#7fd069"
+        android:pathData="M40,38 Q40,34 44,34 L50,34 Q53,34 54,38 L55,44 Q55,47 52,49 L49,51 Q53,59 60,63 L62,60 Q64,57 67,58 L73,60 Q76,61 76,64 L76,69 Q76,73 72,73 Q48,70 40,46 Q39,42 40,38 Z" />
+</vector>
